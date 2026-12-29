@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pucker Up Candy Shop 🍭 - Candy Gallery</title>
+<style>
+  body {
+    margin:0; font-family:Arial, sans-serif; background:#fff7fb;
+  }
+  header {
+    background:#ff4fa1; padding:15px 40px; color:white; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1000;
+  }
+  header a {
+    color:white; text-decoration:none; margin:0 15px; font-weight:600; transition:0.3s;
+  }
+  header a:hover {opacity:0.7;}
+  .nav-link.active {border-bottom:2px solid white; font-weight:bold;}
+  .logo {font-size:28px; font-weight:bold;}
+
+  section {padding:60px 20px;}
+  .section-title {text-align:center; font-size:32px; color:#d63384; margin-bottom:40px;}
+
+  .gallery {
+    display:flex; flex-direction:column; align-items:center; gap:30px;
+  }
+  .img-box {
+    width:90%; max-width:500px; overflow:hidden; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    opacity:0; transform:translateX(-50px); transition: all 0.8s ease;
+  }
+  .img-box.show {
+    opacity:1; transform:translateX(0);
+  }
+  .img-box img {
+    width:100%; display:block; object-fit:cover; transition:transform 0.3s;
+  }
+  .img-box:hover img {transform:scale(1.05);}
+   footer {
+            text-align: center;
+            padding: 15px;
+            background: #ff69b4;
+            color: white;
+            margin-top: 40px;
+        }
+    
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Pucker-Up</div>
+  <nav>
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="menu.html" class="nav-link">Menu</a>
+    <a href="order.html" class="nav-link">Offers&order</a>
+    <a href="candy.html" class="nav-link">Candy</a>
+    <a href="reviews.html" class="nav-link">Reviews</a>
+    <a href="about.html" class="nav-link">About & Contact</a>
+  </nav>
+</header>
+
+<section class="gallery">
+  <h2 class="section-title">Candy Gallery</h2>
+
+  <div class="img-box"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Colorful_and_Inviting_Candy_Store_%2814867133277%29.jpg" alt="Candy 1"></div>
+  <div class="img-box"><img src="https://cittimarkt.de/cache/2/1/8/5/3/218535df1d05c8c608847e3aa183179af43e299d.jpeg" alt="Candy 2"></div>
+  <div class="img-box"><img src="https://s.alicdn.com/@sc04/kf/Hc9a665ccce20416f8b06f33e77653cd6b/Wholesale-Custom-Halal-Chinese-Bulk-Sweet-Confectionery-Candy-Sour-Flavor-Jelly-Gummy-Sweets-and-Candies.jpg" alt="Candy 3"></div>
+  <div class="img-box"><img src="https://www.shutterstock.com/image-photo/colorful-lollipops-different-colored-round-600nw-1960556065.jpg" alt="Candy 4"></div>
+  <div class="img-box"><img src="https://abeautifulmess.com/wp-content/uploads/2024/06/Candy-Salad-.jpg" alt="Candy 5"></div>
+  <div class="img-box"><img src="https://karameller.com/cdn/shop/files/FullSizeRender_38845071-1e12-4fc9-a78b-0a6d7020b666_800x.jpg?v=1698354701" alt="Candy 6"></div>
+  <div class="img-box"><img src="https://thelollybarn.com.au/cdn/shop/files/gummy.jpg?v=1728273831" alt="Candy 7"></div>
+  <div class="img-box"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU5BfIJSuXYkbBrPSJ8mDIHcIs2j5PfsB_gg&s" alt="Candy 8"></div>
+  <div class="img-box"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit-560w,f_auto,q_auto:best/rockcms/2023-10/candy-cz-2x3-231031-fa50a6.jpg" alt="Candy 9"></div>
+  <div class="img-box"><img src="https://images.ctfassets.net/rric2f17v78a/23CUDPd5A1iZ40VbAVTm9X/24e3405ace4476a02cf52adce26cce2e/Candy-Quotes-and-Captions.jpg" alt="Candy 10"></div>
+  <div class="img-box"><img src="https://www.business-sweden.com/imagevault/publishedmedia/rdnchjs4en5wirus5wlr/pickandmix.jpg" alt="Candy 11"></div>
+  <div class="img-box"><img src="https://media.istockphoto.com/id/457898283/photo/sweet-display-on-a-market-in-barcelona.jpg?s=612x612&w=0&k=20&c=Z4NNupSN0eujZiF5tq5P-UfOYio-bjhW7PqEQ0DBLNQ=" alt="Candy 12"></div>
+  
+  
+</section>
+
+<script>
+// Navbar active link
+const current = location.pathname.split("/").pop();
+document.querySelectorAll(".nav-link").forEach(link => {
+  if(link.getAttribute("href") === current) link.classList.add("active");
+});
+
+// Scroll animation
+const boxes = document.querySelectorAll('.img-box');
+window.addEventListener('scroll', checkBoxes);
+checkBoxes();
+function checkBoxes() {
+  const triggerBottom = window.innerHeight * 0.85;
+  boxes.forEach(box => {
+    const boxTop = box.getBoundingClientRect().top;
+    if(boxTop < triggerBottom){
+      box.classList.add('show');
+    }
+  });
+}
+</script>
+<footer>
+    © 2025 Candy Shop — All Rights Reserved
+</footer>
+</body>
+</html>
+

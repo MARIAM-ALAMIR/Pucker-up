@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pucker Up Candy Shop 🍭 - Offers</title>
+  <style>
+    body {margin:0; font-family:Arial, sans-serif; background:#fff7fb;}
+
+    header {background:#ff4fa1; 
+      padding:15px 40px;
+      color:white; 
+      display:flex;
+      justify-content:space-between;
+      align-items:center; 
+      position:sticky;
+      top:0; z-index:1000;}
+
+    header a {color:white;
+       text-decoration:none;
+        margin:0 15px; 
+        font-weight:600; 
+        transition:0.3s;}
+
+    header a:hover {opacity:0.7;}
+
+    .nav-link.active {border-bottom:2px solid white; font-weight:bold;}
+
+    .logo {font-size:28px; font-weight:bold;}
+
+    section {padding:60px 20px;}
+    .section-title {text-align:center; font-size:32px; color:#d63384; margin-bottom:40px;}
+
+    .offer-card {background:white;
+       padding:20px;
+       border-radius:12px;
+       box-shadow:0 4px 10px rgba(0,0,0,0.1);
+       margin-bottom:20px; max-width:500px;
+       margin-left:auto; 
+       margin-right:auto; 
+       transition:0.3s;}
+
+    .offer-card:hover {transform:scale(1.05);}
+    .offer-card h3 {margin-bottom:10px; color:#ff4fa1;}
+    .offer-card p {color:#333;}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Pucker-Up</div>
+  <nav>
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="menu.html" class="nav-link">Menu</a>
+    <a href="order.html" class="nav-link">Offers&order</a>
+     <a href="candy.html"class="nav-link">Candy</a>
+    <a href="reviews.html" class="nav-link">Reviews</a>
+    <a href="about.html" class="nav-link">About & Contact</a>
+  </nav>
+</header>
+
+<section class="offers">
+  <h2 class="section-title">Special Offers</h2>
+
+  <div class="offer-card">
+    <h3>Buy 2 Get 1 Free</h3>
+    <p>On all sour gummies — limited time only!</p>
+  </div>
+
+  <div class="offer-card">
+    <h3>20% Off Jelly Packs</h3>
+    <p>Mix your favorites and save big!</p>
+  </div>
+
+  <div class="offer-card">
+    <h3>Free Delivery</h3>
+    <p>On orders above 500 EGP. Sweet treats at your doorstep!</p>
+  </div>
+
+  
+
+</section>
+
+<script>
+// Navbar active link
+const current = location.pathname.split("/").pop();
+document.querySelectorAll(".nav-link").forEach(link => {
+  if(link.getAttribute("href") === current) link.classList.add("active");
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Candy Shop Order</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5fa;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #d63384;
+}
+
+form {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.product-box {
+    background: #ffe6f2;
+    border: 2px solid #d63384;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+    background: #ffffff;
+}
+
+button {
+    background: #d6336c;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#addBtn {
+    background: #ff8fcf;
+}
+
+
+
+.offer-card.active {
+    background: #d63384;
+    color: white;
+    font-weight: bold;
+}
+
+
+#totalBox {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    margin-top: 20px;
+}
+
+#totalBox p {
+    margin: 5px 0;
+}
+
+#message {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #28a745;
+}
+ footer {
+            text-align: center;
+            padding: 15px;
+            background: #ff69b4;
+            color: white;
+            margin-top: 40px;
+        }
+    
+</style>
+
+</head>
+
+<body>
+
+<h1>Pucker-Up Order</h1>
+
+<form id="Form">
+
+    
+    <div class="product-box">
+        <label>Select Candy</label>
+        <select class="candy">
+            <option value="60">Blue belts - 60</option>
+            <option value="65">Yellow belts - 65</option>
+            <option value="70">Red belts - 70</option>
+            <option value="75">Mix belts - 75</option>
+            <option value="80">Fruit belts - 80</option>
+            <option value="85">Patch kids - 85</option>
+            <option value="90">WM - 90</option>
+            <option value="95">Strawberry rings - 95</option>
+            <option value="100">Mini ramon melon - 100</option>
+            <option value="115"> mini G bear- 115</option>
+            <option value="105">PWBY marshmallow - 105</option>
+            <option value="110">Pink& White marshmallow - 110</option>
+            <option value="115">White marshmallow - 115</option>
+            <option value="120">S marshmallow - 120</option>
+            <option value="125">R lollipop - 125</option>
+            <option value="130">C lollipop - 130</option>
+            <option value="135">Snackle box - 135</option>
+            <option value="140">Colorful candies - 140</option>
+            <option value="145">Happiness box - 145</option>
+            <option value="150">Candy set - 150</option>
+            <option value="155">Candy mix - 155</option>
+        </select>
+
+        <br><br>
+
+        <label>Quantity</label>
+        <input type="number" class="qty" min="1" value="1">
+
+        <br><br>
+
+        <button type="button" class="deleteBtn">Delete</button>
+    </div>
+
+    <!-- Add Product -->
+    <button type="button" id="addBtn">+ Add Product</button>
+
+    <!-- Offers -->
+    <h3>Offers:</h3>
+    <div class="offer-card" data-offer="b2g1">Buy 2 Get 1 Free</div>
+    <div class="offer-card" data-offer="20off">20% Off</div>
+    <div class="offer-card" data-offer="freedelivery">Free Delivery (Orders > 500)</div>
+
+    <!-- Total -->
+    <div id="totalBox">
+        <p><b>Subtotal:</b> <span id="subtotal">0</span> EGP</p>
+        <p><b>Discount:</b> <span id="discount">0</span> EGP</p>
+        <p><b>Shipping:</b> <span id="shipping">50</span> EGP</p>
+        <hr>
+        <p><b>Total:</b> <span id="finalTotal">0</span> EGP</p>
+    </div>
+
+    <button type="submit">Send Order</button>
+
+</form>
+
+<div id="message"></div>
+
+<script>
+// References
+const form = document.getElementById("Form");
+const addBtn = document.getElementById("addBtn");
+const message = document.getElementById("message");
+const offers = document.querySelectorAll(".offer-card");
+
+let activeOffer = null;
+
+// Create product box function 
+function createProductBox() {
+    const box = document.createElement("div");
+    box.className = "product-box";
+    box.innerHTML = `
+        <label>Select Candy</label>
+        <select class="candy">
+            <option value="60">Blue belts - 60</option>
+            <option value="65">Yellow belts - 65</option>
+            <option value="70">Red belts - 70</option>
+            <option value="75">Mix belts - 75</option>
+            <option value="80">Fruit belts - 80</option>
+            <option value="85">Patch kids - 85</option>
+            <option value="90">WM - 90</option>
+            <option value="95">Strawberry rings - 95</option>
+            <option value="100">Mini ramon melon - 100</option>
+            <option value="115"> mini G bear- 115</option>
+            <option value="105">PWBY marshmallow - 105</option>
+            <option value="110">Pink& White marshmallow - 110</option>
+            <option value="115">White marshmallow - 115</option>
+            <option value="120">S marshmallow - 120</option>
+            <option value="125">R lollipop - 125</option>
+            <option value="130">C lollipop - 130</option>
+            <option value="135">Snackle box - 135</option>
+            <option value="140">Colorful candies - 140</option>
+            <option value="145">Happiness box - 145</option>
+            <option value="150">Candy set - 150</option>
+            <option value="155">Candy mix - 155</option>
+        </select>
+
+        <br><br>
+
+        <label>Quantity</label>
+        <input type="number" class="qty" min="1" value="1">
+
+        <br><br>
+
+        <button type="button" class="deleteBtn">Delete</button>
+    `;
+    // Delete button
+    box.querySelector(".deleteBtn").addEventListener("click", () => {
+        box.remove();
+        calculateTotal();
+    });
+
+    return box;
+}
+
+// Add new product
+addBtn.addEventListener("click", function() {
+    const box = createProductBox();
+    form.insertBefore(box, addBtn);
+    calculateTotal();
+});
+
+// Offer click
+offers.forEach(offer => {
+    offer.addEventListener("click", () => {
+        offers.forEach(o => o.classList.remove("active"));
+        if(activeOffer === offer.dataset.offer){
+            activeOffer = null;
+        } else {
+            activeOffer = offer.dataset.offer;
+            offer.classList.add("active");
+        }
+        calculateTotal();
+    });
+});
+
+// Calculate total
+function calculateTotal(){
+    let subtotal = 0;
+    let discount = 0;
+    let shipping = 50;
+
+    const candies = document.querySelectorAll(".candy");
+    const qtys = document.querySelectorAll(".qty");
+    let totalQty = 0;
+
+    candies.forEach((candy, i) => {
+        const price = Number(candy.value);
+        const qty = Number(qtys[i].value);
+        subtotal += price * qty;
+        totalQty += qty;
+    });
+
+    // Apply offers
+    if(activeOffer === "b2g1" && totalQty >= 3){
+        discount = Math.min(...[...candies].map(c => Number(c.value)));
+    } else if(activeOffer === "20off"){
+        discount = subtotal * 0.2;
+    } else if(activeOffer === "freedelivery" && subtotal > 500){
+        shipping = 0;
+    }
+
+    const finalTotal = subtotal - discount + shipping;
+
+    document.getElementById("subtotal").textContent = subtotal.toFixed(2);
+    document.getElementById("discount").textContent = discount.toFixed(2);
+    document.getElementById("shipping").textContent = shipping.toFixed(2);
+    document.getElementById("finalTotal").textContent = finalTotal.toFixed(2);
+}
+
+// Recalculate on input change
+document.addEventListener("input", calculateTotal);
+
+// Submit form
+form.addEventListener("submit", e => {
+    e.preventDefault();
+    message.textContent = "Thank you! Your order is accepted.";
+});
+</script>
+<footer>
+    © 2025 Candy Shop — All Rights Reserved
+</footer>
+</body>
+</html>

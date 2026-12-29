@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Reviews 🍭</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff7fb;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      background: #ff4fa1;
+      padding: 15px 40px;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    header a:hover {
+      opacity: 0.7;
+    }
+
+    /* ===== PAGE TITLE ===== */
+    .title {
+      text-align: center;
+      margin: 120px 20px 40px;
+      font-size: 36px;
+      color: #d63384;
+    }
+
+    /* ===== REVIEWS GRID ===== */
+    .reviews-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 0 40px 60px 40px;
+    }
+
+    .review-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .review-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .review-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .review-name {
+      font-weight: bold;
+      color: #ff4fa1;
+      margin-bottom: 10px;
+    }
+
+    .review-text {
+      font-size: 14px;
+      color: #333;
+    }
+     footer {
+            text-align: center;
+            padding: 15px;
+            background: #ff69b4;
+            color: white;
+            margin-top: 40px;
+        }
+    
+
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Pucker-Up</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="order.html">Offers&order</a>
+    <a href="candy.html">Candy</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="about.html">About & Contact</a>
+  </nav>
+</header>
+
+<h1 class="title">What Our Customers Say 🍬</h1>
+
+<div class="reviews-container">
+
+  <div class="review-card">
+    <img class="review-img" src="https://img.freepik.com/free-photo/lifestyle-beauty-fashion-people-emotions-concept-young-asian-female-office-manager-ceo-with-pleased-expression-standing-white-background-smiling-with-arms-crossed-chest_1258-59329.jpg?semt=ais_hybrid&w=740&q=80" alt="Customer 1">
+    <div class="review-name"> Sara Saad</div>
+    <p class="review-text">“I absolutely love the sour gummy bears! So fresh and delicious 🍭”</p>
+  </div>
+
+  <div class="review-card">
+    <img class="review-img" src="https://plus.unsplash.com/premium_photo-1689551670902-19b441a6afde?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cmFuZG9tJTIwcGVvcGxlfGVufDB8fDB8fHww" alt="Customer 2">
+    <div class="review-name">Asmaa  Ali</div>
+    <p class="review-text">“Mix Candy packs are my favorite. Kids can’t get enough!”</p>
+  </div>
+
+  <div class="review-card">
+    <img class="review-img" src="https://plus.unsplash.com/premium_photo-1661661851101-1160dbfb9e3c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Z29vZCUyMHBlb3BsZXxlbnwwfHwwfHx8MA%3D%3D" alt="Customer 3">
+    <div class="review-name">Laila Hassan</div>
+    <p class="review-text">“Amazing chocolate candies and beautiful packaging. Highly recommend!”</p>
+  </div>
+
+  <div class="review-card">
+    <img class="review-img" src="https://randomuser.me/api/portraits/men/33.jpg" alt="Customer 4">
+    <div class="review-name">Mohamed Nabil</div>
+    <p class="review-text">“Fast delivery and the candies taste like heaven 😍”</p>
+  </div>
+  <div class="review-card">
+  <img class="review-img" src="https://randomuser.me/api/portraits/women/45.jpg" alt="Customer 5">
+  <div class="review-name">Nora Youssef</div>
+  <p class="review-text">“The marshmallows are so soft and yummy! My kids loved them 🍬”</p>
+</div>
+
+<div class="review-card">
+  <img class="review-img" src="data:image/jpeg;base64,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" alt="Customer 6">
+  <div class="review-name">Tamer Salah</div>
+  <p class="review-text">“Excellent service and quality candies. Definitely ordering again!”</p>
+</div>
+
+<div class="review-card">
+  <img class="review-img" src="data:image/jpeg;base64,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" alt="Customer 7">
+  <div class="review-name">Salma Ahmed</div>
+  <p class="review-text">“Beautifully packaged and very tasty. Loved the gummy mix!”</p>
+</div>
+
+<div class="review-card">
+  <img class="review-img" src="https://randomuser.me/api/portraits/men/40.jpg" alt="Customer 8">
+  <div class="review-name">Karim Hassan</div>
+  <p class="review-text">“Fast shipping, amazing flavors, and great customer support 👍”</p>
+</div>
+
+
+</div>
+<footer>
+    © 2025 Candy Shop — All Rights Reserved
+</footer>
+</body>
+</html>
